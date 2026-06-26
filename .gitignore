@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Dataset
+Tea_Leaves_Dataset/
+tea_dataset.zip
+
+# Trained Models
+*.pt
+*.pth
+*.onnx
+runs/
+
+# Reports (optional)
+reports/
+
+# OS
+.DS_Store
+Thumbs.db
